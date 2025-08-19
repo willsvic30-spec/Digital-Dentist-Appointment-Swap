@@ -102,7 +102,7 @@
     (map-get? swap-requests { appointment-id: appointment-id, requester: requester })
 )
 
----
+
 
 ;; contracts/insurance-verifier.clar
 (define-constant ERR_INVALID_INSURANCE (err u201))
